@@ -6,6 +6,7 @@ import {
     ShoppingBag,
     LogOut,
     X,
+    Presentation,
 } from 'lucide-react';
 import useAdminAuth from '../useAdminAuth';
 
@@ -27,6 +28,11 @@ const AdminSidebar = ({ isOpen, onClose }) => {
             path: '/admin/orders',
             icon: ShoppingBag,
             label: 'Orders',
+        },
+        {
+            path: '/admin/Banner',
+            icon: Presentation,
+            label: 'Banner',
         },
     ];
 

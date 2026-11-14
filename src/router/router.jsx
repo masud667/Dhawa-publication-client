@@ -18,6 +18,7 @@ import AboutUs from "../Pages/About/AboutUs";
 import OrderDashboard from "../Admin/Order/OrderDashboard";
 import AdminOrders from "../Admin/Order/AdminOrders";
 import AdminReviews from "../Admin/Reviews/AdminReviews";
+import AdminBannerManager from "../Admin/Components/AdminBannerManager";
 
 export const router = createBrowserRouter([
   {
@@ -61,6 +62,10 @@ export const router = createBrowserRouter([
           {
             path: 'books',
             element: <ProductList />,
+          },
+          {
+            path: 'Banner',
+            element: <AdminBannerManager />,
           },
 
           {
